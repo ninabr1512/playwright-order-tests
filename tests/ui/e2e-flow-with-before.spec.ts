@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
 import { faker } from '@faker-js/faker/locale/en'
-import { LoginPage } from '../pages/login-page'
-import { OrderPage } from '../pages/order-page'
+import { LoginPage } from '../../pom/pages/LoginPage'
+import { OrderPage } from '../../pom/pages/OrderPage'
 import { PASSWORD, USERNAME } from '../../config/env-data'
 
 let loginPage: LoginPage

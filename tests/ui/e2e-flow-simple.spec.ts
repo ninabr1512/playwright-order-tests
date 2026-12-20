@@ -1,8 +1,8 @@
 import { test } from '@playwright/test'
-import { LoginPage } from '../pages/login-page'
+import { LoginPage } from '../../pom/pages/LoginPage'
 import { faker } from '@faker-js/faker/locale/en'
 import { PASSWORD, USERNAME } from '../../config/env-data'
-import { OrderPage } from '../pages/order-page'
+import { OrderPage } from '../../pom/pages/OrderPage'
 
 test('TL-17-1 signIn button disabled when incorrect data inserted', async ({ page }) => {
   const loginPage = new LoginPage(page)
