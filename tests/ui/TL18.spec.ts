@@ -42,4 +42,11 @@ test.describe('TL-18 e2e', () => {
     await orderPage.searchButton.click()
     await foundPage.checkFoundPageVisible()
   })
+  test('TL-18-3 Header and footer are visible on the order page', async () => {
+    await loginPage.signIn(USERNAME, PASSWORD)
+    await orderPage.checkHeader()
+    await orderPage.statusButton.checkVisible()
+    await orderPage.logoutButton.checkVisible()
+    await orderPage.checkFooter()
+  })
 })
